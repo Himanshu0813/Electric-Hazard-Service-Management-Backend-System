@@ -1,0 +1,7 @@
+.metadata/
+Servers/
+target/
+*log.
+.classpath
+.project
+.settings/
